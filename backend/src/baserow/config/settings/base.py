@@ -540,6 +540,7 @@ LANGUAGES = [
     ("pl", "Polish"),
     ("ko", "Korean"),
     ("uk", "Ukrainian"),
+    ("ru", "Russian"),
 ]
 
 TIME_ZONE = "UTC"

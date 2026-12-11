@@ -10,5 +10,6 @@ import 'moment/dist/locale/it'
 import 'moment/dist/locale/pl'
 import 'moment/dist/locale/ko'
 import 'moment/dist/locale/uk'
+import 'moment/dist/locale/ru'
 
 export default moment
